@@ -1,0 +1,39 @@
+:root {
+  --bg: #f4f8f7; --surface: #ffffff; --text: #10201c; --muted: #5b726c;
+  --brand: #0e9f8a; --brand-dark: #0b7a68; --accent: #2563eb;
+  --danger: #dc2626; --warning: #d97706; --border: #dce8e4;
+  --shadow: 0 10px 30px rgba(16, 60, 50, .10); --radius: 16px;
+}
+[data-theme="dark"] {
+  --bg: #0b1512; --surface: #12201b; --text: #e7f2ee; --muted: #9db8b0;
+  --border: #1e332c; --shadow: 0 10px 30px rgba(0,0,0,.45);
+}
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Segoe UI", system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); }
+a { color: var(--brand-dark); text-decoration: none; }
+.container { max-width: 1180px; margin: 0 auto; padding: 0 20px 60px; }
+.hero {
+  background: linear-gradient(135deg, #0e9f8a, #0b6e8a 60%, #2563eb);
+  color: #fff; border-radius: 24px; padding: 44px 36px; margin: 24px 0;
+  box-shadow: var(--shadow);
+}
+.hero h1 { margin: 0 0 10px; font-size: clamp(28px, 4vw, 42px); }
+.hero p { margin: 0 0 22px; opacity: .92; max-width: 620px; line-height: 1.55; }
+.grid { display: grid; gap: 18px; }
+.grid-3 { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+.grid-4 { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+.grid-2 { grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); }
+.section-title { margin: 34px 0 16px; font-size: 24px; }
+.muted { color: var(--muted); }
+.toolbar { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.toolbar input, .toolbar select, .field input, .field select, .field textarea {
+  padding: 11px 14px; border: 1px solid var(--border); border-radius: 12px;
+  background: var(--surface); color: var(--text); font-size: 15px; width: 100%;
+}
+.toolbar .grow { flex: 1 1 240px; }
+.toolbar select { width: auto; }
+.field { margin-bottom: 14px; }
+.field label { display: block; margin-bottom: 6px; font-weight: 600; font-size: 14px; }
+.empty { text-align: center; padding: 48px 20px; color: var(--muted); }
+.footer { text-align: center; color: var(--muted); padding: 28px 0 8px; font-size: 14px; }
+@media (max-width: 640px) { .hero { padding: 30px 22px; } }
